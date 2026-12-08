@@ -19,7 +19,7 @@
 - 🔭 Currently exploring **EKS**, **Data Analytics**, and **Observability**
 - 🌱 Always learning — from serverless to distributed systems
 - ⚡ Go & Java backend developer with a love for clean, pragmatic code
-- 💼 11+ years of experience spanning Infrastructure to Development
+- 💼 14+ years of experience spanning Infrastructure to Development
 
 ---
 
